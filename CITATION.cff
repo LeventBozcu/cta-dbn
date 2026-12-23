@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+title: "CTA-DBN: a causal treatment-aware dynamic Bayesian network for sepsis trajectories"
+message: "If you use this code or the fitted model, please cite the article below."
+type: software
+authors:
+  - family-names: Bozcu
+    given-names: Levent
+  - family-names: Mirinejad
+    given-names: Hossein
+license: MIT
+repository-code: "https://github.com/"
+preferred-citation:
+  type: article
+  title: "Interpretable sepsis trajectory modeling with a causal treatment-aware dynamic Bayesian network"
+  authors:
+    - family-names: Bozcu
+      given-names: Levent
+    - family-names: Mirinejad
+      given-names: Hossein
+  journal: "Computer Methods and Programs in Biomedicine"
+  year: 2026
+  notes: "Under review; details to follow."
+references:
+  - type: conference-paper
+    title: "Interpretable causal modeling of sepsis trajectories using dynamic Bayesian networks"
+    authors:
+      - family-names: Bozcu
+        given-names: Levent
+      - family-names: Mirinejad
+        given-names: Hossein
+    collection-title: "IEEE Engineering in Medicine and Biology Conference (EMBC)"
+    year: 2026

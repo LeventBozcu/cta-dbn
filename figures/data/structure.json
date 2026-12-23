@@ -1,0 +1,679 @@
+{
+ "families": [
+  {
+   "child": "AL",
+   "slice": "first",
+   "parents": [],
+   "latent_parent": true
+  },
+  {
+   "child": "AL",
+   "slice": "next",
+   "parents": [
+    [
+     "AL",
+     1
+    ],
+    [
+     "GCS",
+     1
+    ],
+    [
+     "TB",
+     1
+    ],
+    [
+     "CFB",
+     1
+    ],
+    [
+     "SOFA",
+     1
+    ],
+    [
+     "AL(t-1)",
+     1
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "MAP",
+   "slice": "first",
+   "parents": [],
+   "latent_parent": true
+  },
+  {
+   "child": "MAP",
+   "slice": "next",
+   "parents": [
+    [
+     "AL",
+     1
+    ],
+    [
+     "MAP",
+     1
+    ],
+    [
+     "PC",
+     1
+    ],
+    [
+     "GCS",
+     1
+    ],
+    [
+     "IV",
+     1
+    ],
+    [
+     "SOFA",
+     1
+    ],
+    [
+     "MAP(t-1)",
+     1
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "PF",
+   "slice": "first",
+   "parents": [],
+   "latent_parent": true
+  },
+  {
+   "child": "PF",
+   "slice": "next",
+   "parents": [
+    [
+     "PF",
+     1
+    ],
+    [
+     "SC",
+     1
+    ],
+    [
+     "GCS",
+     1
+    ],
+    [
+     "TB",
+     1
+    ],
+    [
+     "SOFA",
+     1
+    ],
+    [
+     "PF(t-1)",
+     1
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "SC",
+   "slice": "first",
+   "parents": [],
+   "latent_parent": true
+  },
+  {
+   "child": "SC",
+   "slice": "next",
+   "parents": [
+    [
+     "MAP",
+     1
+    ],
+    [
+     "SC",
+     1
+    ],
+    [
+     "SOFA",
+     1
+    ],
+    [
+     "SC(t-1)",
+     1
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "PC",
+   "slice": "first",
+   "parents": [],
+   "latent_parent": true
+  },
+  {
+   "child": "PC",
+   "slice": "next",
+   "parents": [
+    [
+     "PC",
+     1
+    ],
+    [
+     "TB",
+     1
+    ],
+    [
+     "CFB",
+     1
+    ],
+    [
+     "SOFA",
+     1
+    ],
+    [
+     "PC(t-1)",
+     1
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "GCS",
+   "slice": "first",
+   "parents": [],
+   "latent_parent": true
+  },
+  {
+   "child": "GCS",
+   "slice": "next",
+   "parents": [
+    [
+     "SC",
+     1
+    ],
+    [
+     "PC",
+     1
+    ],
+    [
+     "GCS",
+     1
+    ],
+    [
+     "TB",
+     1
+    ],
+    [
+     "SOFA",
+     1
+    ],
+    [
+     "GCS(t-1)",
+     1
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "TB",
+   "slice": "first",
+   "parents": [],
+   "latent_parent": true
+  },
+  {
+   "child": "TB",
+   "slice": "next",
+   "parents": [
+    [
+     "TB",
+     1
+    ],
+    [
+     "SOFA",
+     1
+    ],
+    [
+     "TB(t-1)",
+     1
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "CFB",
+   "slice": "first",
+   "parents": [],
+   "latent_parent": true
+  },
+  {
+   "child": "CFB",
+   "slice": "next",
+   "parents": [
+    [
+     "AL",
+     1
+    ],
+    [
+     "MAP",
+     1
+    ],
+    [
+     "SC",
+     1
+    ],
+    [
+     "CFB",
+     1
+    ],
+    [
+     "IV",
+     1
+    ],
+    [
+     "SOFA",
+     1
+    ],
+    [
+     "CFB(t-1)",
+     1
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "SOFA",
+   "slice": "first",
+   "parents": [],
+   "latent_parent": true
+  },
+  {
+   "child": "SOFA",
+   "slice": "next",
+   "parents": [
+    [
+     "PF",
+     1
+    ],
+    [
+     "SC",
+     1
+    ],
+    [
+     "GCS",
+     1
+    ],
+    [
+     "TB",
+     1
+    ],
+    [
+     "SOFA",
+     1
+    ],
+    [
+     "SOFA(t-1)",
+     1
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "IV",
+   "slice": "first",
+   "parents": [
+    [
+     "MAP",
+     0
+    ],
+    [
+     "CFB",
+     0
+    ]
+   ],
+   "latent_parent": false
+  },
+  {
+   "child": "VP",
+   "slice": "first",
+   "parents": [
+    [
+     "AL",
+     0
+    ],
+    [
+     "MAP",
+     0
+    ]
+   ],
+   "latent_parent": false
+  },
+  {
+   "child": "IV",
+   "slice": "next",
+   "parents": [
+    [
+     "MAP",
+     0
+    ],
+    [
+     "CFB",
+     0
+    ]
+   ],
+   "latent_parent": false
+  },
+  {
+   "child": "VP",
+   "slice": "next",
+   "parents": [
+    [
+     "AL",
+     0
+    ],
+    [
+     "MAP",
+     0
+    ]
+   ],
+   "latent_parent": false
+  },
+  {
+   "child": "H",
+   "slice": "first",
+   "parents": [
+    [
+     "B",
+     0
+    ]
+   ],
+   "latent_parent": true
+  },
+  {
+   "child": "H",
+   "slice": "next",
+   "parents": [
+    [
+     "IV",
+     1
+    ],
+    [
+     "VP",
+     1
+    ]
+   ],
+   "latent_parent": true
+  }
+ ],
+ "mortality_inputs": [
+  "AL",
+  "MAP",
+  "PF",
+  "SC",
+  "PC",
+  "GCS",
+  "TB",
+  "CFB",
+  "IV",
+  "VP",
+  "SOFA",
+  "H_T",
+  "B"
+ ],
+ "K": 8,
+ "additive": {
+  "AL": [
+   "GCS",
+   "TB",
+   "CFB",
+   "SOFA",
+   "AL(t-1)"
+  ],
+  "MAP": [
+   "AL",
+   "PC",
+   "GCS",
+   "SOFA",
+   "MAP(t-1)"
+  ],
+  "PF": [
+   "SC",
+   "GCS",
+   "TB",
+   "SOFA",
+   "PF(t-1)"
+  ],
+  "SC": [
+   "MAP",
+   "SOFA",
+   "SC(t-1)"
+  ],
+  "PC": [
+   "TB",
+   "CFB",
+   "SOFA",
+   "PC(t-1)"
+  ],
+  "GCS": [
+   "SC",
+   "PC",
+   "TB",
+   "SOFA",
+   "GCS(t-1)"
+  ],
+  "TB": [
+   "SOFA",
+   "TB(t-1)"
+  ],
+  "CFB": [
+   "AL",
+   "MAP",
+   "SC",
+   "SOFA",
+   "CFB(t-1)"
+  ],
+  "SOFA": [
+   "PF",
+   "SC",
+   "GCS",
+   "TB",
+   "SOFA(t-1)"
+  ]
+ },
+ "arc_strength": [
+  {
+   "child": "MAP",
+   "parent": "MAP(t-1)",
+   "gain_per_1000": 20.6923
+  },
+  {
+   "child": "SOFA",
+   "parent": "TB",
+   "gain_per_1000": 14.0176
+  },
+  {
+   "child": "SOFA",
+   "parent": "SC",
+   "gain_per_1000": 13.0556
+  },
+  {
+   "child": "SOFA",
+   "parent": "PF",
+   "gain_per_1000": 10.2568
+  },
+  {
+   "child": "CFB",
+   "parent": "CFB(t-1)",
+   "gain_per_1000": 7.7556
+  },
+  {
+   "child": "SOFA",
+   "parent": "GCS",
+   "gain_per_1000": 7.2499
+  },
+  {
+   "child": "SOFA",
+   "parent": "SOFA(t-1)",
+   "gain_per_1000": 4.7348
+  },
+  {
+   "child": "GCS",
+   "parent": "SOFA",
+   "gain_per_1000": 3.634
+  },
+  {
+   "child": "PF",
+   "parent": "PF(t-1)",
+   "gain_per_1000": 3.1676
+  },
+  {
+   "child": "GCS",
+   "parent": "GCS(t-1)",
+   "gain_per_1000": 2.278
+  },
+  {
+   "child": "MAP",
+   "parent": "SOFA",
+   "gain_per_1000": 2.1852
+  },
+  {
+   "child": "SC",
+   "parent": "SC(t-1)",
+   "gain_per_1000": 1.2146
+  },
+  {
+   "child": "GCS",
+   "parent": "PC",
+   "gain_per_1000": 1.1825
+  },
+  {
+   "child": "CFB",
+   "parent": "SC",
+   "gain_per_1000": 1.0534
+  },
+  {
+   "child": "MAP",
+   "parent": "GCS",
+   "gain_per_1000": 1.0443
+  },
+  {
+   "child": "PC",
+   "parent": "PC(t-1)",
+   "gain_per_1000": 0.8665
+  },
+  {
+   "child": "SC",
+   "parent": "SOFA",
+   "gain_per_1000": 0.8345
+  },
+  {
+   "child": "CFB",
+   "parent": "AL",
+   "gain_per_1000": 0.7912
+  },
+  {
+   "child": "CFB",
+   "parent": "MAP",
+   "gain_per_1000": 0.7249
+  },
+  {
+   "child": "CFB",
+   "parent": "SOFA",
+   "gain_per_1000": 0.6868
+  },
+  {
+   "child": "AL",
+   "parent": "AL(t-1)",
+   "gain_per_1000": 0.6844
+  },
+  {
+   "child": "PC",
+   "parent": "CFB",
+   "gain_per_1000": 0.6075
+  },
+  {
+   "child": "GCS",
+   "parent": "SC",
+   "gain_per_1000": 0.5581
+  },
+  {
+   "child": "GCS",
+   "parent": "TB",
+   "gain_per_1000": 0.5037
+  },
+  {
+   "child": "MAP",
+   "parent": "PC",
+   "gain_per_1000": 0.5032
+  },
+  {
+   "child": "TB",
+   "parent": "TB(t-1)",
+   "gain_per_1000": 0.4664
+  },
+  {
+   "child": "MAP",
+   "parent": "AL",
+   "gain_per_1000": 0.4457
+  },
+  {
+   "child": "AL",
+   "parent": "TB",
+   "gain_per_1000": 0.437
+  },
+  {
+   "child": "PF",
+   "parent": "SOFA",
+   "gain_per_1000": 0.4326
+  },
+  {
+   "child": "TB",
+   "parent": "SOFA",
+   "gain_per_1000": 0.3956
+  },
+  {
+   "child": "PF",
+   "parent": "GCS",
+   "gain_per_1000": 0.3351
+  },
+  {
+   "child": "SC",
+   "parent": "MAP",
+   "gain_per_1000": 0.2875
+  },
+  {
+   "child": "AL",
+   "parent": "SOFA",
+   "gain_per_1000": 0.2656
+  },
+  {
+   "child": "PC",
+   "parent": "TB",
+   "gain_per_1000": 0.2648
+  },
+  {
+   "child": "PC",
+   "parent": "SOFA",
+   "gain_per_1000": 0.2604
+  },
+  {
+   "child": "AL",
+   "parent": "GCS",
+   "gain_per_1000": 0.2444
+  },
+  {
+   "child": "PF",
+   "parent": "SC",
+   "gain_per_1000": 0.2426
+  },
+  {
+   "child": "PF",
+   "parent": "TB",
+   "gain_per_1000": 0.2116
+  },
+  {
+   "child": "AL",
+   "parent": "CFB",
+   "gain_per_1000": 0.13
+  }
+ ]
+}

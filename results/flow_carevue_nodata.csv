@@ -1,0 +1,10 @@
+step,stays
+Suspected infection (recomputed),9611
+  under 18 (excluded by the age filter in the same step),2972
+  adults,6639
+  adults with charted data in onset -29 h to +53 h,5593
+  adults without charted data,1046
+    window starts after ICU discharge (onset > 29 h after discharge),728
+    window ends before ICU admission (onset > 53 h before admission),317
+    window overlaps the ICU stay but holds no record,1
+  under-18 stays with age < 1 year (neonates),2955

@@ -1,0 +1,29 @@
+# patient-level data and anything derived from it stays on the machine that holds it
+/data/
+/cache/
+*.csv.gz
+
+# results and figures are written by the scripts; the aggregates that the article reports are committed
+/results/*
+!/results/table4_mortality.csv
+!/results/treatment_response.csv
+!/results/strategy_bootstrap.csv
+!/results/flow_carevue_nodata.csv
+/figures/*.png
+/figures/*.pdf
+/figures/*.pptx
+/figures/data/*
+!/figures/data/structure.json
+!/figures/data/transition_by_start.csv
+!/figures/data/mortality_calibration.csv
+!/figures/data/mortality_summary.csv
+!/figures/data/treatment_response.csv
+!/figures/data/treatment_levels.csv
+!/figures/data/mortality_roc.csv
+!/figures/data/mortality_pr.csv
+
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+.venv/
